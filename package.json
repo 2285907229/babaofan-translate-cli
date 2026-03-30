@@ -1,0 +1,50 @@
+{
+	"private": false,
+	"name": "babaofan-translate-cli",
+	"version": "1.0.2-beta.0",
+	"description": "Beta local CLI for scanning i18n calls, generating semantic keys, translating with Google AI Studio, and updating locale files.",
+	"type": "module",
+	"bin": {
+		"babaofan-translate": "./bin/i18n.js"
+	},
+	"scripts": {
+		"i18n": "node bin/i18n.js"
+	},
+	"files": [
+		"bin",
+		"config.js",
+		"README.md",
+		"utils.js"
+	],
+	"keywords": [
+		"i18n",
+		"cli",
+		"translation",
+		"google-ai-studio",
+		"gemini",
+		"vue",
+		"react",
+		"nextjs",
+		"nuxt"
+	],
+	"author": "",
+	"license": "MIT",
+	"homepage": "https://github.com/2285907229/babaofan-translate-cli#readme",
+	"bugs": {
+		"url": "https://github.com/2285907229/babaofan-translate-cli/issues"
+	},
+	"repository": {
+		"type": "git",
+		"url": "git+https://github.com/2285907229/babaofan-translate-cli.git"
+	},
+	"dependencies": {
+		"@google/genai": "^1.24.0",
+		"@babel/parser": "^7.28.6",
+		"@babel/types": "^7.28.6",
+		"@vue/compiler-sfc": "^3.5.26",
+		"chalk": "^5.3.0",
+		"commander": "^12.1.0",
+		"glob": "^10.3.12",
+		"lodash-es": "^4.17.22"
+	}
+}

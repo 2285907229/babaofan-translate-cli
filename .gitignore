@@ -1,0 +1,7 @@
+*
+!/.gitignore
+!/bin/
+!/bin/**
+!/config.js
+!/package.json
+!/utils.js
